@@ -8,6 +8,7 @@ await TemplateManager.registerTemplate('product-item', '../components/product-it
  *
  * Set the `product` property to show the info button. Clicking it fires a
  * `product-details` event with the product in event.detail, which opens <product-details>.
+ * The cart button fires `add-to-cart` in the same way, which <shopping-cart> counts.
  */
 export class ProductItem extends HTMLElement {
     constructor() {
@@ -30,7 +31,7 @@ export class ProductItem extends HTMLElement {
     }
 
     addToCart() {
-        // TODO: add this.product to the cart
+        this.dispatchEvent(new CustomEvent('add-to-cart', { bubbles: true, composed: true, detail: structuredClone(this.product) }));
     }
 
     showDetails() {

@@ -90,11 +90,18 @@ body {
   height: 20px;
 }
 
+/* Keeps the space while the component loads */
+shopping-cart {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
 /* Side panel, opened by the cart button */
 .side-menu {
   position: fixed;
   inset: 0 0 0 auto;
-  width: 288px;
+  width: min(380px, 100vw);
   height: 100dvh;
   max-height: none;
   padding: 24px;
@@ -115,8 +122,8 @@ body {
   padding: 4px;
 }
 
-.side-menu ul {
-  margin-top: 16px;
+.side-nav {
+  margin-top: 32px;
 }
 
 .side-menu li + li {
@@ -218,6 +225,10 @@ body {
 
   .main-nav {
     display: flex;
+  }
+
+  .side-nav {
+    display: none;
   }
 
   .categories {

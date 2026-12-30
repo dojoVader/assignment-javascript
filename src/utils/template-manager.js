@@ -1,10 +1,7 @@
-// Resolved from this file, so it works whatever page the app is served from
+
 const TEMPLATE_PATH = new URL('../views/', import.meta.url);
 
-/**
- * A simple static template manager that allows registering and rendering HTML templates.
- * The templates are shared by the whole app, so there is no need to create an instance.
- */
+
 export class TemplateManager {
     static templates = new Map();
 

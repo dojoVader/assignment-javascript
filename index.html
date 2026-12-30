@@ -25,27 +25,28 @@
       <button type="button" aria-label="Search" class="icon-button">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8.5"/><path d="m17.5 17.5 4 4"/></svg>
       </button>
-      <button type="button" aria-label="Open menu" popovertarget="menu" class="icon-button">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h3l2.7 12.5h11L21 7H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="17.5" cy="20" r="1.5"/></svg>
-      </button>
+      <shopping-cart menu="menu"></shopping-cart>
     </div>
   </header>
 
-  <!-- Opened by the cart button through the native popover API, no JavaScript needed -->
-  <nav id="menu" popover aria-label="Menu" class="side-menu">
-    <button type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close menu" class="icon-button">
+  <!-- Opened by <shopping-cart> through the native popover API -->
+  <div id="menu" popover role="dialog" aria-label="Cart" class="side-menu">
+    <button type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close cart" class="icon-button">
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
     </button>
-    <ul>
-      <li><a data-links="#/" aria-current="page">Home</a></li>
-      <li><a data-links="#/category/women" aria-current="page">Women</a></li>
-      <li><a data-links="#/category/men">Men</a></li>
-      <li><a data-links="#/category/children">Children</a></li>
-      <li><a data-links="#/category/gifts">Gifts</a></li>
+    <cart-items></cart-items>
 
-
-    </ul>
-  </nav>
+    <!-- Only on small screens, where the top menu is hidden -->
+    <nav aria-label="Menu" class="side-nav">
+      <ul>
+        <li><a data-links="#/" aria-current="page">Home</a></li>
+        <li><a data-links="#/category/women" aria-current="page">Women</a></li>
+        <li><a data-links="#/category/men">Men</a></li>
+        <li><a data-links="#/category/children">Children</a></li>
+        <li><a data-links="#/category/gifts">Gifts</a></li>
+      </ul>
+    </nav>
+  </div>
 
   <main class="container">
     <h1 class="page-title">

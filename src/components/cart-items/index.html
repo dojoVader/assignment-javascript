@@ -1,0 +1,141 @@
+<style>
+  *,
+  *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  :host {
+    display: block;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  h2 {
+    font-family: var(--font-display, serif);
+    font-size: 22px;
+    font-weight: 400;
+    outline: none;
+  }
+
+  .empty {
+    margin-top: 12px;
+    color: var(--color-muted, #6b6b66);
+  }
+
+  ul {
+    margin-top: 16px;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    gap: 14px;
+    padding-block: 14px;
+    border-bottom: 1px dotted var(--color-line, #d4d4d4);
+  }
+
+  img {
+    display: block;
+    width: 72px;
+    height: 90px;
+    object-fit: cover;
+    background: #f6f6f6;
+  }
+
+  .row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .colour {
+    color: var(--color-muted, #6b6b66);
+  }
+
+  .price,
+  .total {
+    font-family: var(--font-display, serif);
+  }
+
+  .controls {
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  .quantity {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--color-line, #d4d4d4);
+    border-radius: 999px;
+  }
+
+  .value {
+    min-width: 20px;
+    text-align: center;
+  }
+
+  button {
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  .decrease,
+  .increase {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .remove {
+    padding: 4px 0;
+    color: var(--color-muted, #6b6b66);
+    text-decoration: underline;
+  }
+
+  .summary {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+</style>
+
+<section aria-labelledby="heading">
+  <h2 id="heading" tabindex="-1">Your cart</h2>
+  <p class="empty">Your cart is empty.</p>
+  <ul></ul>
+  <p class="row summary"><span>Total</span><span class="total"></span></p>
+</section>
+
+<template>
+  <li>
+    <img alt="">
+    <div>
+      <p class="row"><span class="name"></span><span class="price"></span></p>
+      <p class="colour"></p>
+      <div class="row controls">
+        <div class="quantity" role="group">
+          <button type="button" class="decrease" aria-label="Decrease quantity">−</button>
+          <span class="value" aria-live="polite"></span>
+          <button type="button" class="increase" aria-label="Increase quantity">+</button>
+        </div>
+        <button type="button" class="remove">Remove</button>
+      </div>
+    </div>
+  </li>
+</template>
