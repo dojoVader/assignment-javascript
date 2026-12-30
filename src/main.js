@@ -5,6 +5,7 @@ import { showProduct } from './views/product/index.js';
 import { showCheckout } from './views/checkout/index.js';
 import { showNotFound } from './views/page-not-found/index.js';
 import './components/product-item/index.js';
+import './components/product-details/index.js';
 
 /**
  *  Defined Routes for our application

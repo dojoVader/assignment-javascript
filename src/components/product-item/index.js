@@ -4,28 +4,37 @@ await TemplateManager.registerTemplate('product-item', '../components/product-it
 
 /**
  * A product card. All of its content comes from slots:
- * image, badge, like, liked, title, price, color (one element per colour) and more-colors.
+ * image, badge, title, price, color (one element per colour) and more-colors.
  *
- * The `liked` attribute holds the like state. Clicking the button toggles it and
- * fires a `like-change` event with { liked } in event.detail.
+ * Set the `product` property to show the info button. Clicking it fires a
+ * `product-details` event with the product in event.detail, which opens <product-details>.
  */
 export class ProductItem extends HTMLElement {
-    static observedAttributes = ['liked'];
-
     constructor() {
         super();
         this.attachShadow({ mode: 'open' }).innerHTML = TemplateManager.getTemplate('product-item') ?? '';
-        this.likeButton = this.shadowRoot.querySelector('.like');
-        this.likeButton?.addEventListener('click', () => this.toggleLike());
+        this.infoButton = this.shadowRoot.querySelector('.info');
+        this.infoButton?.addEventListener('click', () => this.showDetails());
+        this.shadowRoot.querySelector('.add-to-cart')?.addEventListener('click', () => this.addToCart());
     }
 
-    attributeChangedCallback() {
-        this.likeButton?.setAttribute('aria-pressed', this.hasAttribute('liked'));
+    #product = null;
+
+    get product() {
+        return this.#product;
     }
 
-    toggleLike() {
-        const liked = this.toggleAttribute('liked');
-        this.dispatchEvent(new CustomEvent('like-change', { bubbles: true, detail: { liked } }));
+    set product(product) {
+        this.#product = product;
+        if (this.infoButton) this.infoButton.hidden = !product;
+    }
+
+    addToCart() {
+        // TODO: add this.product to the cart
+    }
+
+    showDetails() {
+        this.dispatchEvent(new CustomEvent('product-details', { bubbles: true, composed: true, detail: this.product }));
     }
 }
 

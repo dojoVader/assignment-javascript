@@ -1,4 +1,5 @@
 import './index.js';
+import { formatPrice } from '../../utils/format-price.js';
 
 const NEW_FOR_DAYS = 30;
 
@@ -37,10 +38,6 @@ function slotted(tag, slot, text = '') {
     return element;
 }
 
-function formatPrice(amount, currency) {
-    return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(amount);
-}
-
 function getBadge(product) {
     if (product.salePrice !== null) return 'Sale';
     const ageInDays = (Date.now() - new Date(product.dateAdded)) / 86_400_000;
@@ -50,6 +47,7 @@ function getBadge(product) {
 
 export function createProductItem(product) {
     const item = document.createElement('product-item');
+    item.product = product;
 
     const image = slotted('img', 'image');
     image.loading = 'lazy';

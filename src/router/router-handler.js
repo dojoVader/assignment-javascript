@@ -1,5 +1,5 @@
 /**
- * @description Minimal routing for the application. It matches the URL hash (e.g. #/category/women)
+ * @description Minimal routing for the application. It matches the URL hash (e.g., #/category/women)
  * against the routes bound in main.js and renders the appropriate view.
  */
 
