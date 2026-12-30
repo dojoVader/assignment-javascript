@@ -17,6 +17,7 @@ export class ShoppingCart extends HTMLElement {
     connectedCallback() {
         document.addEventListener('add-to-cart', this.handleAdd);
         document.addEventListener('cart-quantity', this.handleQuantity);
+        document.addEventListener('cart-clear', this.handleClear);
         window.addEventListener('storage', this.handleStorage);   // changes made in other tabs
         // The popovertarget attribute cannot see outside the shadow DOM, but this property can
         if (this.button) this.button.popoverTargetElement = document.getElementById(this.getAttribute('menu'));
@@ -26,6 +27,7 @@ export class ShoppingCart extends HTMLElement {
     disconnectedCallback() {
         document.removeEventListener('add-to-cart', this.handleAdd);
         document.removeEventListener('cart-quantity', this.handleQuantity);
+        document.removeEventListener('cart-clear', this.handleClear);
         window.removeEventListener('storage', this.handleStorage);
     }
 
@@ -49,6 +51,11 @@ export class ShoppingCart extends HTMLElement {
         } else {
             this.#items = this.#items.filter((item) => item.id !== id);
         }
+        this.update();
+    };
+
+    handleClear = () => {
+        this.#items = [];
         this.update();
     };
 

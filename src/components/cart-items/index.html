@@ -113,6 +113,19 @@
     margin-top: 16px;
     font-size: 16px;
   }
+
+  .checkout {
+    width: 100%;
+    margin-top: 16px;
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: var(--color-ink, #1c1c1a);
+    color: #fff;
+  }
+
+  :host([hide-checkout]) .checkout {
+    display: none;
+  }
 </style>
 
 <section aria-labelledby="heading">
@@ -120,6 +133,7 @@
   <p class="empty">Your cart is empty.</p>
   <ul></ul>
   <p class="row summary"><span>Total</span><span class="total"></span></p>
+  <button type="button" class="checkout">Checkout</button>
 </section>
 
 <template>

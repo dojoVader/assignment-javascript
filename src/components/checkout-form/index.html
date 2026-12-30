@@ -1,0 +1,115 @@
+<style>
+  *,
+  *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  :host {
+    display: block;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .layout,
+  .done {
+    padding-block: 24px 64px;
+  }
+
+  .layout {
+    display: grid;
+    gap: 40px;
+  }
+
+  h2 {
+    font-family: var(--font-display, serif);
+    font-size: 22px;
+    font-weight: 400;
+    outline: none;
+  }
+
+  .fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  label {
+    display: block;
+  }
+
+  .wide {
+    grid-column: 1 / -1;
+  }
+
+  input {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    padding: 10px 12px;
+    border: 1px solid #8a8a85;
+    border-radius: 6px;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+  }
+
+  button {
+    margin-top: 24px;
+    padding: 11px 28px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--color-ink, #1c1c1a);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .done p {
+    margin-top: 8px;
+  }
+
+  @media (min-width: 768px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr) 360px;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .layout.empty {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+</style>
+
+<div class="layout">
+  <form>
+    <h2>Delivery details</h2>
+    <div class="fields">
+      <label class="wide">Full name <input name="name" autocomplete="name" required></label>
+      <label class="wide">Email <input name="email" type="email" autocomplete="email" required></label>
+      <label class="wide">Address <input name="address" autocomplete="street-address" required></label>
+      <label>City <input name="city" autocomplete="address-level2" required></label>
+      <label>Postcode <input name="postcode" autocomplete="postal-code" required></label>
+    </div>
+    <button type="submit">Place order</button>
+  </form>
+  <slot></slot>
+  <div class="nothing" hidden>
+    <button type="button" class="home">Continue shopping</button>
+  </div>
+</div>
+
+<div class="done" hidden>
+  <h2 tabindex="-1">Thank you for your order</h2>
+  <p class="message"></p>
+  <button type="button" class="home">Continue shopping</button>
+</div>

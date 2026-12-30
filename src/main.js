@@ -8,6 +8,7 @@ import './components/product-item/index.js';
 import './components/product-details/index.js';
 import './components/shopping-cart/index.js';
 import './components/cart-items/index.js';
+import './components/checkout-form/index.js';
 
 /**
  *  Defined Routes for our application

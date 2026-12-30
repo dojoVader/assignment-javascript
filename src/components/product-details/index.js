@@ -1,5 +1,5 @@
 import { TemplateManager } from '../../utils/template-manager.js';
-import { formatPrice } from '../../utils/format-price.js';
+import { fillProductDetails } from '../../utils/fill-product-details.js';
 
 await TemplateManager.registerTemplate('product-details', '../components/product-details/index.html');
 
@@ -42,34 +42,9 @@ export class ProductDetails extends HTMLElement {
     }
 
     fill(product) {
-        const find = (selector) => this.shadowRoot.querySelector(selector);
-        const onSale = product.salePrice !== null;
-
-        find('.image').src = product.image.url;
-        find('.image').alt = product.image.alt;
-        find('.collection').textContent = `${product.category.join(', ')} · ${product.collection.join(', ')}`;
-        find('.title').textContent = product.name;
-        find('.current-price').textContent = formatPrice(onSale ? product.salePrice : product.price, product.currency);
-        find('.old-price').textContent = onSale ? formatPrice(product.price, product.currency) : '';
-        find('.description').textContent = product.description;
-        find('.colour').textContent = product.colour;
-        find('.units').textContent = product.units;
-        find('.sku').textContent = product.sku;
-        find('.sizes').replaceChildren(...product.variants.map(createSize));
+        this.shadowRoot.querySelector('.title').textContent = product.name;
+        fillProductDetails(this.shadowRoot, product);
     }
-}
-
-function createSize({ size, units }) {
-    const item = document.createElement('li');
-    item.textContent = size;
-    if (units === 0) {
-        item.className = 'sold-out';
-        const note = document.createElement('span');
-        note.className = 'visually-hidden';
-        note.textContent = ' (sold out)';
-        item.append(note);
-    }
-    return item;
 }
 
 customElements.define('product-details', ProductDetails);

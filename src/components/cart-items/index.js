@@ -1,6 +1,7 @@
 import { TemplateManager } from '../../utils/template-manager.js';
 import { CartStorage } from '../../utils/cart-storage.js';
 import { formatPrice } from '../../utils/format-price.js';
+import { navigate } from '../../router/router-handler.js';
 
 await TemplateManager.registerTemplate('cart-items', '../components/cart-items/index.html');
 
@@ -12,6 +13,10 @@ export class CartItems extends HTMLElement {
     constructor() {
         super();
         this.attachShadow({ mode: 'open' }).innerHTML = TemplateManager.getTemplate('cart-items') ?? '';
+        this.shadowRoot.querySelector('.checkout')?.addEventListener('click', () => {
+            this.closest('[popover]')?.hidePopover();
+            navigate('/checkout');
+        });
     }
 
     connectedCallback() {
@@ -53,6 +58,7 @@ export class CartItems extends HTMLElement {
         find('.empty').hidden = !isEmpty;
         find('ul').hidden = isEmpty;
         find('.summary').hidden = isEmpty;
+        find('.checkout').hidden = isEmpty;
         if (!isEmpty) {
             const total = items.reduce((sum, item) => sum + getPrice(item) * item.quantity, 0);
             find('.total').textContent = formatPrice(total, items[0].currency);
