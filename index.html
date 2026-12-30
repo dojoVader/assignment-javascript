@@ -11,16 +11,14 @@
 </head>
 <body>
   <header class="site-header container">
-    <a href="#" class="logo">Kewo's Store.</a>
+    <a data-links="#/" class="logo">Kewo's Store.</a>
 
     <nav aria-label="Main" class="main-nav">
-      <a href="#" aria-current="page">Women </a>
-      <a href="#">Men </a>
-      <a href="#">Children </a>
-      <a href="#">Gifts</a>
-      <a href="#">Bags</a>
-      <a href="#">Beauty</a>
-      <a href="#">Stories</a>
+      <a data-links="#/" aria-current="page">Home </a>
+      <a data-links="#/category/women" aria-current="page">Women </a>
+      <a data-links="#/category/men">Men </a>
+      <a data-links="#/category/children">Children </a>
+
     </nav>
 
     <div class="header-actions">
@@ -39,13 +37,12 @@
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
     </button>
     <ul>
-      <li><a href="#" aria-current="page">Women</a></li>
-      <li><a href="#">Men</a></li>
-      <li><a href="#">Children</a></li>
-      <li><a href="#">Gifts</a></li>
-      <li><a href="#">Bags</a></li>
-      <li><a href="#">Beauty</a></li>
-      <li><a href="#">Stories</a></li>
+      <li><a data-links="#/" aria-current="page">Home</a></li>
+      <li><a data-links="#/category/women" aria-current="page">Women</a></li>
+      <li><a data-links="#/category/men">Men</a></li>
+      <li><a data-links="#/category/children">Children</a></li>
+      <li><a data-links="#/category/gifts">Gifts</a></li>
+
 
     </ul>
   </nav>
@@ -55,16 +52,21 @@
       Latest Collections
     </h1>
 
-    <div class="category-bar">
-      <div role="group" aria-label="Category" class="categories">
-        <button type="button" aria-pressed="true">All</button>
-        <button type="button" aria-pressed="false">Coats &amp; Jackets</button>
-        <button type="button" aria-pressed="false">Clothes</button>
-        <button type="button" aria-pressed="false">Scarves</button>
-        <button type="button" aria-pressed="false">Bags</button>
-        <button type="button" aria-pressed="false">Shoes</button>
-      </div>
+<!--    <div class="category-bar">-->
+<!--      <div role="group" aria-label="Category" class="categories">-->
+<!--        <button type="button" aria-pressed="true">All</button>-->
+<!--        <button type="button" aria-pressed="false">Coats &amp; Jackets</button>-->
+<!--        <button type="button" aria-pressed="false">Clothes</button>-->
+<!--        <button type="button" aria-pressed="false">Scarves</button>-->
+<!--        <button type="button" aria-pressed="false">Bags</button>-->
+<!--        <button type="button" aria-pressed="false">Shoes</button>-->
+<!--      </div>-->
+<!--    </div>-->
+
+    <div id="mainApp">
+      <!-- Product cards will be dynamically inserted here -->
     </div>
   </main>
+  <script type="module" src="src/main.js"></script>
 </body>
 </html>

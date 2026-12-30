@@ -1,0 +1,2864 @@
+[
+  {
+    "id": 1,
+    "sku": "KS-COT-001",
+    "name": "Classic Trench Coat",
+    "slug": "classic-trench-coat-beige",
+    "description": "A double-breasted trench coat with a neat collar.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 188.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Beige",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 43,
+    "variants": [
+      {
+        "sku": "KS-COT-001-XS",
+        "colour": "Beige",
+        "size": "XS",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-001-S",
+        "colour": "Beige",
+        "size": "S",
+        "units": 5
+      },
+      {
+        "sku": "KS-COT-001-M",
+        "colour": "Beige",
+        "size": "M",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-001-L",
+        "colour": "Beige",
+        "size": "L",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-001-XL",
+        "colour": "Beige",
+        "size": "XL",
+        "units": 3
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/S4541GKUE4.jpg",
+      "alt": "Classic Trench Coat in beige",
+      "credit": "JESHOOTS.com",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/girl-talking-S4541GKUE4"
+    },
+    "dateAdded": "2026-11-15"
+  },
+  {
+    "id": 2,
+    "sku": "KS-COT-002",
+    "name": "Hooded Winter Coat",
+    "slug": "hooded-winter-coat-navy",
+    "description": "A warm hooded coat for cold walks.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 164.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Navy",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 26,
+    "variants": [
+      {
+        "sku": "KS-COT-002-XS",
+        "colour": "Navy",
+        "size": "XS",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-002-S",
+        "colour": "Navy",
+        "size": "S",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-002-M",
+        "colour": "Navy",
+        "size": "M",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-002-L",
+        "colour": "Navy",
+        "size": "L",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-002-XL",
+        "colour": "Navy",
+        "size": "XL",
+        "units": 0
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/R1SCM3R58Y.jpg",
+      "alt": "Hooded Winter Coat in navy",
+      "credit": "Jordan Sanchez",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/girl-woman-R1SCM3R58Y"
+    },
+    "dateAdded": "2026-07-23"
+  },
+  {
+    "id": 3,
+    "sku": "KS-COT-003",
+    "name": "Utility Parka",
+    "slug": "utility-parka-khaki",
+    "description": "A relaxed parka with roomy pockets.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 148.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Khaki",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 54,
+    "variants": [
+      {
+        "sku": "KS-COT-003-XS",
+        "colour": "Khaki",
+        "size": "XS",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-003-S",
+        "colour": "Khaki",
+        "size": "S",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-003-M",
+        "colour": "Khaki",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-003-L",
+        "colour": "Khaki",
+        "size": "L",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-003-XL",
+        "colour": "Khaki",
+        "size": "XL",
+        "units": 3
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/OIA16DC2DP.jpg",
+      "alt": "Utility Parka in khaki",
+      "credit": "Brodie Vissers",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/people-girl-OIA16DC2DP"
+    },
+    "dateAdded": "2026-11-19"
+  },
+  {
+    "id": 4,
+    "sku": "KS-COT-004",
+    "name": "Longline Rain Jacket",
+    "slug": "longline-rain-jacket-black",
+    "description": "A lightweight jacket for wet days.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 128.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Black",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 31,
+    "variants": [
+      {
+        "sku": "KS-COT-004-XS",
+        "colour": "Black",
+        "size": "XS",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-004-S",
+        "colour": "Black",
+        "size": "S",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-004-M",
+        "colour": "Black",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-004-L",
+        "colour": "Black",
+        "size": "L",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-004-XL",
+        "colour": "Black",
+        "size": "XL",
+        "units": 0
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/Q8FQMQWYKB.jpg",
+      "alt": "Longline Rain Jacket in black",
+      "credit": "Daria Shevtsova",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/model-pose-Q8FQMQWYKB"
+    },
+    "dateAdded": "2026-11-25"
+  },
+  {
+    "id": 5,
+    "sku": "KS-COT-005",
+    "name": "Pleat-Back Coat",
+    "slug": "pleat-back-coat-yellow",
+    "description": "A bright coat with a pleated back.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 174.99,
+    "salePrice": 139.99,
+    "currency": "USD",
+    "colour": "Yellow",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 33,
+    "variants": [
+      {
+        "sku": "KS-COT-005-XS",
+        "colour": "Yellow",
+        "size": "XS",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-005-S",
+        "colour": "Yellow",
+        "size": "S",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-005-M",
+        "colour": "Yellow",
+        "size": "M",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-005-L",
+        "colour": "Yellow",
+        "size": "L",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-005-XL",
+        "colour": "Yellow",
+        "size": "XL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/5GB7LPF8SD.jpg",
+      "alt": "Pleat-Back Coat in yellow",
+      "credit": "donterase",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/person-woman-5GB7LPF8SD"
+    },
+    "dateAdded": "2026-09-13"
+  },
+  {
+    "id": 6,
+    "sku": "KS-COT-006",
+    "name": "Faux Fur Trim Jacket",
+    "slug": "faux-fur-trim-jacket-tan",
+    "description": "A fitted jacket with a soft faux fur trim.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 158.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Tan",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 45,
+    "variants": [
+      {
+        "sku": "KS-COT-006-XS",
+        "colour": "Tan",
+        "size": "XS",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-006-S",
+        "colour": "Tan",
+        "size": "S",
+        "units": 5
+      },
+      {
+        "sku": "KS-COT-006-M",
+        "colour": "Tan",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-006-L",
+        "colour": "Tan",
+        "size": "L",
+        "units": 12
+      },
+      {
+        "sku": "KS-COT-006-XL",
+        "colour": "Tan",
+        "size": "XL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/D5ZWQMEFTK.jpg",
+      "alt": "Faux Fur Trim Jacket in tan",
+      "credit": "Matt Moloney",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fashion-D5ZWQMEFTK"
+    },
+    "dateAdded": "2026-07-27"
+  },
+  {
+    "id": 7,
+    "sku": "KS-COT-007",
+    "name": "Belted Trench Coat",
+    "slug": "belted-trench-coat-pink",
+    "description": "A long, belted trench coat in a bold colour.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 194.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Pink",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 29,
+    "variants": [
+      {
+        "sku": "KS-COT-007-XS",
+        "colour": "Pink",
+        "size": "XS",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-007-S",
+        "colour": "Pink",
+        "size": "S",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-007-M",
+        "colour": "Pink",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-007-L",
+        "colour": "Pink",
+        "size": "L",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-007-XL",
+        "colour": "Pink",
+        "size": "XL",
+        "units": 0
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/WMA6XJ29UW.jpg",
+      "alt": "Belted Trench Coat in pink",
+      "credit": "Kiki Zhang",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/urban-heels-WMA6XJ29UW"
+    },
+    "dateAdded": "2026-12-06"
+  },
+  {
+    "id": 8,
+    "sku": "KS-COT-008",
+    "name": "Hooded Casual Jacket",
+    "slug": "hooded-casual-jacket-tan",
+    "description": "An easy hooded jacket for everyday wear.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 118.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Tan",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 91,
+    "variants": [
+      {
+        "sku": "KS-COT-008-S",
+        "colour": "Tan",
+        "size": "S",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-008-M",
+        "colour": "Tan",
+        "size": "M",
+        "units": 24
+      },
+      {
+        "sku": "KS-COT-008-L",
+        "colour": "Tan",
+        "size": "L",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-008-XL",
+        "colour": "Tan",
+        "size": "XL",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-008-XXL",
+        "colour": "Tan",
+        "size": "XXL",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/DZS42HXB10.jpg",
+      "alt": "Hooded Casual Jacket in tan",
+      "credit": "Adrianna Calvo",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/guy-man-DZS42HXB10"
+    },
+    "dateAdded": "2026-11-27"
+  },
+  {
+    "id": 9,
+    "sku": "KS-COT-009",
+    "name": "Field Jacket",
+    "slug": "field-jacket-black",
+    "description": "A simple jacket that layers well over knitwear.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 138.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Black",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 64,
+    "variants": [
+      {
+        "sku": "KS-COT-009-S",
+        "colour": "Black",
+        "size": "S",
+        "units": 24
+      },
+      {
+        "sku": "KS-COT-009-M",
+        "colour": "Black",
+        "size": "M",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-009-L",
+        "colour": "Black",
+        "size": "L",
+        "units": 12
+      },
+      {
+        "sku": "KS-COT-009-XL",
+        "colour": "Black",
+        "size": "XL",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-009-XXL",
+        "colour": "Black",
+        "size": "XXL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/IS2NXEIDJV.jpg",
+      "alt": "Field Jacket in black",
+      "credit": "Burst",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/man-coffee-IS2NXEIDJV"
+    },
+    "dateAdded": "2026-12-26"
+  },
+  {
+    "id": 10,
+    "sku": "KS-COT-010",
+    "name": "Denim Trucker Jacket",
+    "slug": "denim-trucker-jacket-light-blue",
+    "description": "A classic denim jacket with a regular fit.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 97.99,
+    "salePrice": 77.99,
+    "currency": "USD",
+    "colour": "Light Blue",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 62,
+    "variants": [
+      {
+        "sku": "KS-COT-010-S",
+        "colour": "Light Blue",
+        "size": "S",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-010-M",
+        "colour": "Light Blue",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-010-L",
+        "colour": "Light Blue",
+        "size": "L",
+        "units": 12
+      },
+      {
+        "sku": "KS-COT-010-XL",
+        "colour": "Light Blue",
+        "size": "XL",
+        "units": 24
+      },
+      {
+        "sku": "KS-COT-010-XXL",
+        "colour": "Light Blue",
+        "size": "XXL",
+        "units": 15
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/32ZVN7GBO4.jpg",
+      "alt": "Denim Trucker Jacket in light blue",
+      "credit": "Lucas Sankey",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/guy-man-32ZVN7GBO4"
+    },
+    "dateAdded": "2026-10-23"
+  },
+  {
+    "id": 11,
+    "sku": "KS-COT-011",
+    "name": "Harrington Jacket",
+    "slug": "harrington-jacket-red",
+    "description": "A short zip jacket with a ribbed hem.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 124.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Red",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 43,
+    "variants": [
+      {
+        "sku": "KS-COT-011-S",
+        "colour": "Red",
+        "size": "S",
+        "units": 12
+      },
+      {
+        "sku": "KS-COT-011-M",
+        "colour": "Red",
+        "size": "M",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-011-L",
+        "colour": "Red",
+        "size": "L",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-011-XL",
+        "colour": "Red",
+        "size": "XL",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-011-XXL",
+        "colour": "Red",
+        "size": "XXL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/40F3CF1918.jpg",
+      "alt": "Harrington Jacket in red",
+      "credit": "Jordan McQueen",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/guy-man-40F3CF1918"
+    },
+    "dateAdded": "2026-09-26"
+  },
+  {
+    "id": 12,
+    "sku": "KS-COT-012",
+    "name": "Wool Overcoat",
+    "slug": "wool-overcoat-grey",
+    "description": "A smart overcoat to wear over a roll neck.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 228.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Grey",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 52,
+    "variants": [
+      {
+        "sku": "KS-COT-012-S",
+        "colour": "Grey",
+        "size": "S",
+        "units": 5
+      },
+      {
+        "sku": "KS-COT-012-M",
+        "colour": "Grey",
+        "size": "M",
+        "units": 24
+      },
+      {
+        "sku": "KS-COT-012-L",
+        "colour": "Grey",
+        "size": "L",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-012-XL",
+        "colour": "Grey",
+        "size": "XL",
+        "units": 0
+      },
+      {
+        "sku": "KS-COT-012-XXL",
+        "colour": "Grey",
+        "size": "XXL",
+        "units": 3
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/6DRHQVHUIH.jpg",
+      "alt": "Wool Overcoat in grey",
+      "credit": "Bruce Mars",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/man-smiling-6DRHQVHUIH"
+    },
+    "dateAdded": "2026-11-20"
+  },
+  {
+    "id": 13,
+    "sku": "KS-CLO-013",
+    "name": "Floral Tea Dress",
+    "slug": "floral-tea-dress-navy",
+    "description": "A short-sleeved dress with a small floral print.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 78.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Navy",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 93,
+    "variants": [
+      {
+        "sku": "KS-CLO-013-XS",
+        "colour": "Navy",
+        "size": "XS",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-013-S",
+        "colour": "Navy",
+        "size": "S",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-013-M",
+        "colour": "Navy",
+        "size": "M",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-013-L",
+        "colour": "Navy",
+        "size": "L",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-013-XL",
+        "colour": "Navy",
+        "size": "XL",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/KDQ60E3BPD.jpg",
+      "alt": "Floral Tea Dress in navy",
+      "credit": "Valeria Boltneva",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-dress-KDQ60E3BPD"
+    },
+    "dateAdded": "2026-07-18"
+  },
+  {
+    "id": 14,
+    "sku": "KS-CLO-014",
+    "name": "Off-Shoulder Summer Dress",
+    "slug": "off-shoulder-summer-dress-white",
+    "description": "A light, floaty dress for warm days.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 84.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "White",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 42,
+    "variants": [
+      {
+        "sku": "KS-CLO-014-XS",
+        "colour": "White",
+        "size": "XS",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-014-S",
+        "colour": "White",
+        "size": "S",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-014-M",
+        "colour": "White",
+        "size": "M",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-014-L",
+        "colour": "White",
+        "size": "L",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-014-XL",
+        "colour": "White",
+        "size": "XL",
+        "units": 0
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/OO6YBBXJAB.jpg",
+      "alt": "Off-Shoulder Summer Dress in white",
+      "credit": "Matt Bango",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-dress-OO6YBBXJAB"
+    },
+    "dateAdded": "2026-12-27"
+  },
+  {
+    "id": 15,
+    "sku": "KS-CLO-015",
+    "name": "Flowing Maxi Dress",
+    "slug": "flowing-maxi-dress-yellow",
+    "description": "A full-length dress with a soft drape.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 109.99,
+    "salePrice": 87.99,
+    "currency": "USD",
+    "colour": "Yellow",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 83,
+    "variants": [
+      {
+        "sku": "KS-CLO-015-XS",
+        "colour": "Yellow",
+        "size": "XS",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-015-S",
+        "colour": "Yellow",
+        "size": "S",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-015-M",
+        "colour": "Yellow",
+        "size": "M",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-015-L",
+        "colour": "Yellow",
+        "size": "L",
+        "units": 20
+      },
+      {
+        "sku": "KS-CLO-015-XL",
+        "colour": "Yellow",
+        "size": "XL",
+        "units": 15
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/8TVOG5RHOA.jpg",
+      "alt": "Flowing Maxi Dress in yellow",
+      "credit": "Unknown",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/sad-woman-8TVOG5RHOA"
+    },
+    "dateAdded": "2026-07-06"
+  },
+  {
+    "id": 16,
+    "sku": "KS-CLO-016",
+    "name": "Sleeveless Shell Top",
+    "slug": "sleeveless-shell-top-blue",
+    "description": "A clean sleeveless top for work or weekends.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 44.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Blue",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 71,
+    "variants": [
+      {
+        "sku": "KS-CLO-016-XS",
+        "colour": "Blue",
+        "size": "XS",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-016-S",
+        "colour": "Blue",
+        "size": "S",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-016-M",
+        "colour": "Blue",
+        "size": "M",
+        "units": 5
+      },
+      {
+        "sku": "KS-CLO-016-L",
+        "colour": "Blue",
+        "size": "L",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-016-XL",
+        "colour": "Blue",
+        "size": "XL",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/CZ4LDC7W8R.jpg",
+      "alt": "Sleeveless Shell Top in blue",
+      "credit": "Christian Mackie",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fashion-CZ4LDC7W8R"
+    },
+    "dateAdded": "2026-07-16"
+  },
+  {
+    "id": 17,
+    "sku": "KS-CLO-017",
+    "name": "Puff Sleeve Sweater",
+    "slug": "puff-sleeve-sweater-cream",
+    "description": "A fine knit sweater with puffed sleeves.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 67.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Cream",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 53,
+    "variants": [
+      {
+        "sku": "KS-CLO-017-XS",
+        "colour": "Cream",
+        "size": "XS",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-017-S",
+        "colour": "Cream",
+        "size": "S",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-017-M",
+        "colour": "Cream",
+        "size": "M",
+        "units": 5
+      },
+      {
+        "sku": "KS-CLO-017-L",
+        "colour": "Cream",
+        "size": "L",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-017-XL",
+        "colour": "Cream",
+        "size": "XL",
+        "units": 20
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/PT99RR9DAE.jpg",
+      "alt": "Puff Sleeve Sweater in cream",
+      "credit": "Matt Moloney",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fashion-PT99RR9DAE"
+    },
+    "dateAdded": "2026-10-09"
+  },
+  {
+    "id": 18,
+    "sku": "KS-CLO-018",
+    "name": "Chunky Knit Cardigan",
+    "slug": "chunky-knit-cardigan-grey",
+    "description": "An oversized cardigan for easy layering.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 88.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Grey",
+    "size": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "units": 76,
+    "variants": [
+      {
+        "sku": "KS-CLO-018-XS",
+        "colour": "Grey",
+        "size": "XS",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-018-S",
+        "colour": "Grey",
+        "size": "S",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-018-M",
+        "colour": "Grey",
+        "size": "M",
+        "units": 5
+      },
+      {
+        "sku": "KS-CLO-018-L",
+        "colour": "Grey",
+        "size": "L",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-018-XL",
+        "colour": "Grey",
+        "size": "XL",
+        "units": 20
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/QGXSDEZ0FE.jpg",
+      "alt": "Chunky Knit Cardigan in grey",
+      "credit": "Beauty and Fashion",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fashion-QGXSDEZ0FE"
+    },
+    "dateAdded": "2026-11-18"
+  },
+  {
+    "id": 19,
+    "sku": "KS-CLO-019",
+    "name": "Tailored Suit",
+    "slug": "tailored-suit-navy",
+    "description": "A slim two-piece suit for formal occasions.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 348.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Navy",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 69,
+    "variants": [
+      {
+        "sku": "KS-CLO-019-S",
+        "colour": "Navy",
+        "size": "S",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-019-M",
+        "colour": "Navy",
+        "size": "M",
+        "units": 5
+      },
+      {
+        "sku": "KS-CLO-019-L",
+        "colour": "Navy",
+        "size": "L",
+        "units": 20
+      },
+      {
+        "sku": "KS-CLO-019-XL",
+        "colour": "Navy",
+        "size": "XL",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-019-XXL",
+        "colour": "Navy",
+        "size": "XXL",
+        "units": 20
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/J18ZCO3IPA.jpg",
+      "alt": "Tailored Suit in navy",
+      "credit": "Olu Eletu",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/suit-jacket-J18ZCO3IPA"
+    },
+    "dateAdded": "2026-09-30"
+  },
+  {
+    "id": 20,
+    "sku": "KS-CLO-020",
+    "name": "Three-Piece Suit",
+    "slug": "three-piece-suit-grey",
+    "description": "A classic suit with a matching waistcoat.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 388.99,
+    "salePrice": 310.99,
+    "currency": "USD",
+    "colour": "Grey",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 41,
+    "variants": [
+      {
+        "sku": "KS-CLO-020-S",
+        "colour": "Grey",
+        "size": "S",
+        "units": 20
+      },
+      {
+        "sku": "KS-CLO-020-M",
+        "colour": "Grey",
+        "size": "M",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-020-L",
+        "colour": "Grey",
+        "size": "L",
+        "units": 5
+      },
+      {
+        "sku": "KS-CLO-020-XL",
+        "colour": "Grey",
+        "size": "XL",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-020-XXL",
+        "colour": "Grey",
+        "size": "XXL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/JFY2UHOX4H.jpg",
+      "alt": "Three-Piece Suit in grey",
+      "credit": "Scott Webb",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/groom-guy-JFY2UHOX4H"
+    },
+    "dateAdded": "2026-08-08"
+  },
+  {
+    "id": 21,
+    "sku": "KS-CLO-021",
+    "name": "Tweed Blazer",
+    "slug": "tweed-blazer-burgundy",
+    "description": "A textured blazer that dresses up or down.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 209.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Burgundy",
+    "size": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "units": 45,
+    "variants": [
+      {
+        "sku": "KS-CLO-021-S",
+        "colour": "Burgundy",
+        "size": "S",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-021-M",
+        "colour": "Burgundy",
+        "size": "M",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-021-L",
+        "colour": "Burgundy",
+        "size": "L",
+        "units": 0
+      },
+      {
+        "sku": "KS-CLO-021-XL",
+        "colour": "Burgundy",
+        "size": "XL",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-021-XXL",
+        "colour": "Burgundy",
+        "size": "XXL",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/72ZCJJ8K6I.jpg",
+      "alt": "Tweed Blazer in burgundy",
+      "credit": "Heng Films",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/people-man-72ZCJJ8K6I"
+    },
+    "dateAdded": "2026-09-06"
+  },
+  {
+    "id": 22,
+    "sku": "KS-SCF-022",
+    "name": "Checked Winter Scarf",
+    "slug": "checked-winter-scarf-camel",
+    "description": "A soft checked scarf with a classic pattern.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 38.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Camel",
+    "size": [
+      "One Size"
+    ],
+    "units": 23,
+    "variants": [
+      {
+        "sku": "KS-SCF-022-OS",
+        "colour": "Camel",
+        "size": "One Size",
+        "units": 23
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/3B930640FA.jpg",
+      "alt": "Checked Winter Scarf in camel",
+      "credit": "JESHOOTS.com",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/watch-time-3B930640FA"
+    },
+    "dateAdded": "2026-07-02"
+  },
+  {
+    "id": 23,
+    "sku": "KS-SCF-023",
+    "name": "Chunky Knit Scarf",
+    "slug": "chunky-knit-scarf-grey",
+    "description": "A long, thick scarf for the coldest days.",
+    "category": [
+      "Men",
+      "Women"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 34.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Grey",
+    "size": [
+      "One Size"
+    ],
+    "units": 14,
+    "variants": [
+      {
+        "sku": "KS-SCF-023-OS",
+        "colour": "Grey",
+        "size": "One Size",
+        "units": 14
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/M2U9VL0ZWG.jpg",
+      "alt": "Chunky Knit Scarf in grey",
+      "credit": "Clem Onojeghuo",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/beanie-scarf-M2U9VL0ZWG"
+    },
+    "dateAdded": "2026-10-16"
+  },
+  {
+    "id": 24,
+    "sku": "KS-SCF-024",
+    "name": "Ribbed Wool Scarf",
+    "slug": "ribbed-wool-scarf-olive",
+    "description": "A ribbed scarf that wraps up snugly.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 41.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Olive",
+    "size": [
+      "One Size"
+    ],
+    "units": 39,
+    "variants": [
+      {
+        "sku": "KS-SCF-024-OS",
+        "colour": "Olive",
+        "size": "One Size",
+        "units": 39
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/IAAVICHVMT.jpg",
+      "alt": "Ribbed Wool Scarf in olive",
+      "credit": "Clem Onojeghuo",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/beanie-scarf-IAAVICHVMT"
+    },
+    "dateAdded": "2026-10-03"
+  },
+  {
+    "id": 25,
+    "sku": "KS-SCF-025",
+    "name": "Tartan Fringe Scarf",
+    "slug": "tartan-fringe-scarf-teal",
+    "description": "A colourful tartan scarf with fringed ends.",
+    "category": [
+      "Women",
+      "Children"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 31.99,
+    "salePrice": 25.99,
+    "currency": "USD",
+    "colour": "Teal",
+    "size": [
+      "One Size"
+    ],
+    "units": 25,
+    "variants": [
+      {
+        "sku": "KS-SCF-025-OS",
+        "colour": "Teal",
+        "size": "One Size",
+        "units": 25
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/8EWVXLRYFG.jpg",
+      "alt": "Tartan Fringe Scarf in teal",
+      "credit": "Travel Photographer",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/blue-scarf-8EWVXLRYFG"
+    },
+    "dateAdded": "2026-08-02"
+  },
+  {
+    "id": 26,
+    "sku": "KS-SCF-026",
+    "name": "Printed Cotton Scarf",
+    "slug": "printed-cotton-scarf-crimson",
+    "description": "A lightweight scarf with a small repeat print.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 28.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Crimson",
+    "size": [
+      "One Size"
+    ],
+    "units": 37,
+    "variants": [
+      {
+        "sku": "KS-SCF-026-OS",
+        "colour": "Crimson",
+        "size": "One Size",
+        "units": 37
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/TDLN0K7OLA.jpg",
+      "alt": "Printed Cotton Scarf in crimson",
+      "credit": "Seacoast Sage",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/sari-scarf-TDLN0K7OLA"
+    },
+    "dateAdded": "2026-12-06"
+  },
+  {
+    "id": 27,
+    "sku": "KS-SCF-027",
+    "name": "Everyday Wrap Scarf",
+    "slug": "everyday-wrap-scarf-brown",
+    "description": "A soft scarf for breezy evenings.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Scarves"
+    ],
+    "price": 33.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Brown",
+    "size": [
+      "One Size"
+    ],
+    "units": 8,
+    "variants": [
+      {
+        "sku": "KS-SCF-027-OS",
+        "colour": "Brown",
+        "size": "One Size",
+        "units": 8
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/FB82X2VFWT.jpg",
+      "alt": "Everyday Wrap Scarf in brown",
+      "credit": "Matthew Henry",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/leatherjacket-scarf-FB82X2VFWT"
+    },
+    "dateAdded": "2026-10-25"
+  },
+  {
+    "id": 28,
+    "sku": "KS-BAG-028",
+    "name": "Leather Weekend Duffle",
+    "slug": "leather-weekend-duffle-brown",
+    "description": "A roomy duffle bag for short trips.",
+    "category": [
+      "Men",
+      "Women"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 244.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Brown",
+    "size": [
+      "One Size"
+    ],
+    "units": 40,
+    "variants": [
+      {
+        "sku": "KS-BAG-028-OS",
+        "colour": "Brown",
+        "size": "One Size",
+        "units": 40
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/Z9ESJO45V5.jpg",
+      "alt": "Leather Weekend Duffle in brown",
+      "credit": "Harsh Jadav",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/handbag-leather-Z9ESJO45V5"
+    },
+    "dateAdded": "2026-10-09"
+  },
+  {
+    "id": 29,
+    "sku": "KS-BAG-029",
+    "name": "Round Straw Tote",
+    "slug": "round-straw-tote-natural",
+    "description": "A woven tote for markets and beach days.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 58.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Natural",
+    "size": [
+      "One Size"
+    ],
+    "units": 30,
+    "variants": [
+      {
+        "sku": "KS-BAG-029-OS",
+        "colour": "Natural",
+        "size": "One Size",
+        "units": 30
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/JECZQ1QNZM.jpg",
+      "alt": "Round Straw Tote in natural",
+      "credit": "Beauty and Fashion",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fresh-JECZQ1QNZM"
+    },
+    "dateAdded": "2026-10-11"
+  },
+  {
+    "id": 30,
+    "sku": "KS-BAG-030",
+    "name": "Floral Clutch Bag",
+    "slug": "floral-clutch-bag-black",
+    "description": "A compact clutch with a floral print.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 71.99,
+    "salePrice": 57.99,
+    "currency": "USD",
+    "colour": "Black",
+    "size": [
+      "One Size"
+    ],
+    "units": 30,
+    "variants": [
+      {
+        "sku": "KS-BAG-030-OS",
+        "colour": "Black",
+        "size": "One Size",
+        "units": 30
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/ZUHVDUIUWN.jpg",
+      "alt": "Floral Clutch Bag in black",
+      "credit": "Beauty and Fashion",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/purse-bag-ZUHVDUIUWN"
+    },
+    "dateAdded": "2026-07-27"
+  },
+  {
+    "id": 31,
+    "sku": "KS-BAG-031",
+    "name": "Leather Briefcase",
+    "slug": "leather-briefcase-tan",
+    "description": "A structured briefcase that fits a laptop.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 214.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Tan",
+    "size": [
+      "One Size"
+    ],
+    "units": 35,
+    "variants": [
+      {
+        "sku": "KS-BAG-031-OS",
+        "colour": "Tan",
+        "size": "One Size",
+        "units": 35
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/AW1I0L8YDZ.jpg",
+      "alt": "Leather Briefcase in tan",
+      "credit": "Olu Eletu",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/guy-man-AW1I0L8YDZ"
+    },
+    "dateAdded": "2026-12-10"
+  },
+  {
+    "id": 32,
+    "sku": "KS-BAG-032",
+    "name": "Everyday Backpack",
+    "slug": "everyday-backpack-mustard",
+    "description": "A light backpack for school or the commute.",
+    "category": [
+      "Women",
+      "Children"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 63.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Mustard",
+    "size": [
+      "One Size"
+    ],
+    "units": 30,
+    "variants": [
+      {
+        "sku": "KS-BAG-032-OS",
+        "colour": "Mustard",
+        "size": "One Size",
+        "units": 30
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/LE23HHZVIF.jpg",
+      "alt": "Everyday Backpack in mustard",
+      "credit": "Felix Russell-Saw",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/yellow-backpack-LE23HHZVIF"
+    },
+    "dateAdded": "2026-07-16"
+  },
+  {
+    "id": 33,
+    "sku": "KS-BAG-033",
+    "name": "Canvas Rucksack",
+    "slug": "canvas-rucksack-green",
+    "description": "A sturdy rucksack with leather-look straps.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 94.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Green",
+    "size": [
+      "One Size"
+    ],
+    "units": 17,
+    "variants": [
+      {
+        "sku": "KS-BAG-033-OS",
+        "colour": "Green",
+        "size": "One Size",
+        "units": 17
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/THRCTPZSJP.jpg",
+      "alt": "Canvas Rucksack in green",
+      "credit": "Jakob Owens",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/bag-backpack-THRCTPZSJP"
+    },
+    "dateAdded": "2026-07-18"
+  },
+  {
+    "id": 34,
+    "sku": "KS-BAG-034",
+    "name": "Leather Satchel",
+    "slug": "leather-satchel-brown",
+    "description": "A satchel with two front buckles.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Bags"
+    ],
+    "price": 184.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Brown",
+    "size": [
+      "One Size"
+    ],
+    "units": 18,
+    "variants": [
+      {
+        "sku": "KS-BAG-034-OS",
+        "colour": "Brown",
+        "size": "One Size",
+        "units": 18
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/DQCQ6W96UC.jpg",
+      "alt": "Leather Satchel in brown",
+      "credit": "%C1lvaro%20Serrano",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/bag-leather-DQCQ6W96UC"
+    },
+    "dateAdded": "2026-10-21"
+  },
+  {
+    "id": 35,
+    "sku": "KS-SHO-035",
+    "name": "Strappy Heeled Sandals",
+    "slug": "strappy-heeled-sandals-black",
+    "description": "High-heeled sandals with crossed straps.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 114.99,
+    "salePrice": 91.99,
+    "currency": "USD",
+    "colour": "Black",
+    "size": [
+      "EU 36",
+      "EU 37",
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41"
+    ],
+    "units": 26,
+    "variants": [
+      {
+        "sku": "KS-SHO-035-EU36",
+        "colour": "Black",
+        "size": "EU 36",
+        "units": 5
+      },
+      {
+        "sku": "KS-SHO-035-EU37",
+        "colour": "Black",
+        "size": "EU 37",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-035-EU38",
+        "colour": "Black",
+        "size": "EU 38",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-035-EU39",
+        "colour": "Black",
+        "size": "EU 39",
+        "units": 0
+      },
+      {
+        "sku": "KS-SHO-035-EU40",
+        "colour": "Black",
+        "size": "EU 40",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-035-EU41",
+        "colour": "Black",
+        "size": "EU 41",
+        "units": 0
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/UOQEL3GJBA.jpg",
+      "alt": "Strappy Heeled Sandals in black",
+      "credit": "Beauty and Fashion",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/fashion-woman-UOQEL3GJBA"
+    },
+    "dateAdded": "2026-11-23"
+  },
+  {
+    "id": 36,
+    "sku": "KS-SHO-036",
+    "name": "Lace-Up Trainers",
+    "slug": "lace-up-trainers-white",
+    "description": "Simple white trainers that go with everything.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 74.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "White",
+    "size": [
+      "EU 36",
+      "EU 37",
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41"
+    ],
+    "units": 34,
+    "variants": [
+      {
+        "sku": "KS-SHO-036-EU36",
+        "colour": "White",
+        "size": "EU 36",
+        "units": 5
+      },
+      {
+        "sku": "KS-SHO-036-EU37",
+        "colour": "White",
+        "size": "EU 37",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-036-EU38",
+        "colour": "White",
+        "size": "EU 38",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-036-EU39",
+        "colour": "White",
+        "size": "EU 39",
+        "units": 0
+      },
+      {
+        "sku": "KS-SHO-036-EU40",
+        "colour": "White",
+        "size": "EU 40",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-036-EU41",
+        "colour": "White",
+        "size": "EU 41",
+        "units": 8
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/G0ZSILNZ0H.jpg",
+      "alt": "Lace-Up Trainers in white",
+      "credit": "Kristin Hardwick",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/gadget-fashion-G0ZSILNZ0H"
+    },
+    "dateAdded": "2026-12-05"
+  },
+  {
+    "id": 37,
+    "sku": "KS-SHO-037",
+    "name": "Knee-High Boots",
+    "slug": "knee-high-boots-white",
+    "description": "Tall boots with a smooth finish.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 168.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "White",
+    "size": [
+      "EU 36",
+      "EU 37",
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41"
+    ],
+    "units": 91,
+    "variants": [
+      {
+        "sku": "KS-SHO-037-EU36",
+        "colour": "White",
+        "size": "EU 36",
+        "units": 20
+      },
+      {
+        "sku": "KS-SHO-037-EU37",
+        "colour": "White",
+        "size": "EU 37",
+        "units": 5
+      },
+      {
+        "sku": "KS-SHO-037-EU38",
+        "colour": "White",
+        "size": "EU 38",
+        "units": 12
+      },
+      {
+        "sku": "KS-SHO-037-EU39",
+        "colour": "White",
+        "size": "EU 39",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-037-EU40",
+        "colour": "White",
+        "size": "EU 40",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-037-EU41",
+        "colour": "White",
+        "size": "EU 41",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/YGVXW34U9X.jpg",
+      "alt": "Knee-High Boots in white",
+      "credit": "Matt Moloney",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-fashion-YGVXW34U9X"
+    },
+    "dateAdded": "2026-08-01"
+  },
+  {
+    "id": 38,
+    "sku": "KS-SHO-038",
+    "name": "Running Shoes",
+    "slug": "running-shoes-multicolour",
+    "description": "Cushioned shoes for daily runs.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 104.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Multicolour",
+    "size": [
+      "EU 36",
+      "EU 37",
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41"
+    ],
+    "units": 111,
+    "variants": [
+      {
+        "sku": "KS-SHO-038-EU36",
+        "colour": "Multicolour",
+        "size": "EU 36",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-038-EU37",
+        "colour": "Multicolour",
+        "size": "EU 37",
+        "units": 24
+      },
+      {
+        "sku": "KS-SHO-038-EU38",
+        "colour": "Multicolour",
+        "size": "EU 38",
+        "units": 24
+      },
+      {
+        "sku": "KS-SHO-038-EU39",
+        "colour": "Multicolour",
+        "size": "EU 39",
+        "units": 24
+      },
+      {
+        "sku": "KS-SHO-038-EU40",
+        "colour": "Multicolour",
+        "size": "EU 40",
+        "units": 24
+      },
+      {
+        "sku": "KS-SHO-038-EU41",
+        "colour": "Multicolour",
+        "size": "EU 41",
+        "units": 12
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/7SOVYEAFVL.jpg",
+      "alt": "Running Shoes in multicolour",
+      "credit": "Burst",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-sneakers-7SOVYEAFVL"
+    },
+    "dateAdded": "2026-07-22"
+  },
+  {
+    "id": 39,
+    "sku": "KS-SHO-039",
+    "name": "Casual Low-Top Sneakers",
+    "slug": "casual-low-top-sneakers-cream",
+    "description": "Low-top sneakers for all-day comfort.",
+    "category": [
+      "Women"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 81.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Cream",
+    "size": [
+      "EU 36",
+      "EU 37",
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41"
+    ],
+    "units": 64,
+    "variants": [
+      {
+        "sku": "KS-SHO-039-EU36",
+        "colour": "Cream",
+        "size": "EU 36",
+        "units": 5
+      },
+      {
+        "sku": "KS-SHO-039-EU37",
+        "colour": "Cream",
+        "size": "EU 37",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-039-EU38",
+        "colour": "Cream",
+        "size": "EU 38",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-039-EU39",
+        "colour": "Cream",
+        "size": "EU 39",
+        "units": 12
+      },
+      {
+        "sku": "KS-SHO-039-EU40",
+        "colour": "Cream",
+        "size": "EU 40",
+        "units": 24
+      },
+      {
+        "sku": "KS-SHO-039-EU41",
+        "colour": "Cream",
+        "size": "EU 41",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/BKSLYECRJN.jpg",
+      "alt": "Casual Low-Top Sneakers in cream",
+      "credit": "Studio 7042",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/woman-white-BKSLYECRJN"
+    },
+    "dateAdded": "2026-11-10"
+  },
+  {
+    "id": 40,
+    "sku": "KS-SHO-040",
+    "name": "Leather Dress Shoes",
+    "slug": "leather-dress-shoes-brown",
+    "description": "Polished shoes for the office and beyond.",
+    "category": [
+      "Men"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 144.99,
+    "salePrice": 115.99,
+    "currency": "USD",
+    "colour": "Brown",
+    "size": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "units": 40,
+    "variants": [
+      {
+        "sku": "KS-SHO-040-EU40",
+        "colour": "Brown",
+        "size": "EU 40",
+        "units": 0
+      },
+      {
+        "sku": "KS-SHO-040-EU41",
+        "colour": "Brown",
+        "size": "EU 41",
+        "units": 8
+      },
+      {
+        "sku": "KS-SHO-040-EU42",
+        "colour": "Brown",
+        "size": "EU 42",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-040-EU43",
+        "colour": "Brown",
+        "size": "EU 43",
+        "units": 5
+      },
+      {
+        "sku": "KS-SHO-040-EU44",
+        "colour": "Brown",
+        "size": "EU 44",
+        "units": 0
+      },
+      {
+        "sku": "KS-SHO-040-EU45",
+        "colour": "Brown",
+        "size": "EU 45",
+        "units": 12
+      }
+    ],
+    "image": {
+      "url": "https://cdn.stocksnap.io/img-thumbs/960w/KCIU8RWM09.jpg",
+      "alt": "Leather Dress Shoes in brown",
+      "credit": "Olu Eletu",
+      "license": "CC0 1.0",
+      "source": "https://stocksnap.io/photo/boardroom-business-KCIU8RWM09"
+    },
+    "dateAdded": "2026-12-12"
+  },
+  {
+    "id": 41,
+    "sku": "KS-SHO-041",
+    "name": "Mini Canvas Sneakers",
+    "slug": "mini-canvas-sneakers-grey",
+    "description": "Tiny lace-up sneakers for first adventures.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Shoes"
+    ],
+    "price": 31.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Grey",
+    "size": [
+      "EU 22",
+      "EU 24",
+      "EU 26",
+      "EU 28"
+    ],
+    "units": 35,
+    "variants": [
+      {
+        "sku": "KS-SHO-041-EU22",
+        "colour": "Grey",
+        "size": "EU 22",
+        "units": 3
+      },
+      {
+        "sku": "KS-SHO-041-EU24",
+        "colour": "Grey",
+        "size": "EU 24",
+        "units": 12
+      },
+      {
+        "sku": "KS-SHO-041-EU26",
+        "colour": "Grey",
+        "size": "EU 26",
+        "units": 15
+      },
+      {
+        "sku": "KS-SHO-041-EU28",
+        "colour": "Grey",
+        "size": "EU 28",
+        "units": 5
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Baby_shoes_%28Unsplash%29.jpg/960px-Baby_shoes_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Mini Canvas Sneakers in grey",
+      "credit": "Drew Hays drew_hays",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Baby_shoes_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-09-30"
+  },
+  {
+    "id": 42,
+    "sku": "KS-CLO-042",
+    "name": "Fair Isle Jumper",
+    "slug": "fair-isle-jumper-multicolour",
+    "description": "A patterned jumper for chilly days.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 37.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Multicolour",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 39,
+    "variants": [
+      {
+        "sku": "KS-CLO-042-23Y",
+        "colour": "Multicolour",
+        "size": "2-3Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-042-45Y",
+        "colour": "Multicolour",
+        "size": "4-5Y",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-042-67Y",
+        "colour": "Multicolour",
+        "size": "6-7Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-042-89Y",
+        "colour": "Multicolour",
+        "size": "8-9Y",
+        "units": 8
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Child_in_sweater_%28Unsplash%29.jpg/960px-Child_in_sweater_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Fair Isle Jumper in multicolour",
+      "credit": "Michał Parzuchowski mparzuchowski",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Child_in_sweater_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-08-31"
+  },
+  {
+    "id": 43,
+    "sku": "KS-CLO-043",
+    "name": "Nordic Knit Sweater",
+    "slug": "nordic-knit-sweater-blue",
+    "description": "A cosy sweater with a Nordic pattern.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 41.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Blue",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 60,
+    "variants": [
+      {
+        "sku": "KS-CLO-043-23Y",
+        "colour": "Blue",
+        "size": "2-3Y",
+        "units": 20
+      },
+      {
+        "sku": "KS-CLO-043-45Y",
+        "colour": "Blue",
+        "size": "4-5Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-043-67Y",
+        "colour": "Blue",
+        "size": "6-7Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-043-89Y",
+        "colour": "Blue",
+        "size": "8-9Y",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Child_with_a_red_cup_%28Unsplash%29.jpg/960px-Child_with_a_red_cup_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Nordic Knit Sweater in blue",
+      "credit": "Annie Spratt anniespratt",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Child_with_a_red_cup_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-09-30"
+  },
+  {
+    "id": 44,
+    "sku": "KS-CLO-044",
+    "name": "Tulle Tutu Skirt",
+    "slug": "tulle-tutu-skirt-white",
+    "description": "A layered tutu made for twirling.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 27.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "White",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 36,
+    "variants": [
+      {
+        "sku": "KS-CLO-044-23Y",
+        "colour": "White",
+        "size": "2-3Y",
+        "units": 0
+      },
+      {
+        "sku": "KS-CLO-044-45Y",
+        "colour": "White",
+        "size": "4-5Y",
+        "units": 0
+      },
+      {
+        "sku": "KS-CLO-044-67Y",
+        "colour": "White",
+        "size": "6-7Y",
+        "units": 12
+      },
+      {
+        "sku": "KS-CLO-044-89Y",
+        "colour": "White",
+        "size": "8-9Y",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Child_in_tutu._%28Unsplash%29.jpg/960px-Child_in_tutu._%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Tulle Tutu Skirt in white",
+      "credit": "Marjorie Bertrand machossette",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Child_in_tutu._(Unsplash).jpg"
+    },
+    "dateAdded": "2026-09-05"
+  },
+  {
+    "id": 45,
+    "sku": "KS-CLO-045",
+    "name": "Short Sleeve Romper",
+    "slug": "short-sleeve-romper-yellow",
+    "description": "A comfy romper for playtime.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 25.99,
+    "salePrice": 20.99,
+    "currency": "USD",
+    "colour": "Yellow",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 62,
+    "variants": [
+      {
+        "sku": "KS-CLO-045-23Y",
+        "colour": "Yellow",
+        "size": "2-3Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-045-45Y",
+        "colour": "Yellow",
+        "size": "4-5Y",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-045-67Y",
+        "colour": "Yellow",
+        "size": "6-7Y",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-045-89Y",
+        "colour": "Yellow",
+        "size": "8-9Y",
+        "units": 15
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Escape_from_the_sandbox_%28Unsplash%29.jpg/960px-Escape_from_the_sandbox_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Short Sleeve Romper in yellow",
+      "credit": "Alexander Dummer 4dgraphic",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Escape_from_the_sandbox_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-10-02"
+  },
+  {
+    "id": 46,
+    "sku": "KS-CLO-046",
+    "name": "Long Sleeve Top",
+    "slug": "long-sleeve-top-pink",
+    "description": "A soft top for everyday wear.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 23.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Pink",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 22,
+    "variants": [
+      {
+        "sku": "KS-CLO-046-23Y",
+        "colour": "Pink",
+        "size": "2-3Y",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-046-45Y",
+        "colour": "Pink",
+        "size": "4-5Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-046-67Y",
+        "colour": "Pink",
+        "size": "6-7Y",
+        "units": 3
+      },
+      {
+        "sku": "KS-CLO-046-89Y",
+        "colour": "Pink",
+        "size": "8-9Y",
+        "units": 8
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Great_Grandma%27s_Pearls_%28Unsplash%29.jpg/960px-Great_Grandma%27s_Pearls_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Long Sleeve Top in pink",
+      "credit": "Kelly Sikkema kelsikkema",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Grandma%27s_Pearls_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-10-29"
+  },
+  {
+    "id": 47,
+    "sku": "KS-CLO-047",
+    "name": "Everyday T-Shirt",
+    "slug": "everyday-t-shirt-pink",
+    "description": "A simple T-shirt for sunny days.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 17.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Pink",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 55,
+    "variants": [
+      {
+        "sku": "KS-CLO-047-23Y",
+        "colour": "Pink",
+        "size": "2-3Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-047-45Y",
+        "colour": "Pink",
+        "size": "4-5Y",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-047-67Y",
+        "colour": "Pink",
+        "size": "6-7Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-CLO-047-89Y",
+        "colour": "Pink",
+        "size": "8-9Y",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Karl_Fredrickson_2016-03-17_%28Unsplash%29.jpg/960px-Karl_Fredrickson_2016-03-17_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Everyday T-Shirt in pink",
+      "credit": "Karl Fredrickson kfred",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Karl_Fredrickson_2016-03-17_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-12-07"
+  },
+  {
+    "id": 48,
+    "sku": "KS-CLO-048",
+    "name": "Animal Patch Trousers",
+    "slug": "animal-patch-trousers-teal",
+    "description": "Soft trousers with animal faces on the knees.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Clothes"
+    ],
+    "price": 29.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Teal",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 42,
+    "variants": [
+      {
+        "sku": "KS-CLO-048-23Y",
+        "colour": "Teal",
+        "size": "2-3Y",
+        "units": 0
+      },
+      {
+        "sku": "KS-CLO-048-45Y",
+        "colour": "Teal",
+        "size": "4-5Y",
+        "units": 24
+      },
+      {
+        "sku": "KS-CLO-048-67Y",
+        "colour": "Teal",
+        "size": "6-7Y",
+        "units": 15
+      },
+      {
+        "sku": "KS-CLO-048-89Y",
+        "colour": "Teal",
+        "size": "8-9Y",
+        "units": 3
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Toddler_Toy_Floor_Riga_%28Unsplash%29.jpg/960px-Toddler_Toy_Floor_Riga_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Animal Patch Trousers in teal",
+      "credit": "Daiga Ellaby daiga_ellaby",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Toddler_Toy_Floor_Riga_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": 49,
+    "sku": "KS-COT-049",
+    "name": "Waterproof Rain Suit",
+    "slug": "waterproof-rain-suit-blue",
+    "description": "A full rain suit for jumping in puddles.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 54.99,
+    "salePrice": null,
+    "currency": "USD",
+    "colour": "Blue",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 55,
+    "variants": [
+      {
+        "sku": "KS-COT-049-23Y",
+        "colour": "Blue",
+        "size": "2-3Y",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-049-45Y",
+        "colour": "Blue",
+        "size": "4-5Y",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-049-67Y",
+        "colour": "Blue",
+        "size": "6-7Y",
+        "units": 8
+      },
+      {
+        "sku": "KS-COT-049-89Y",
+        "colour": "Blue",
+        "size": "8-9Y",
+        "units": 24
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Alexander_Dummer_2016_%28Unsplash%29.jpg/960px-Alexander_Dummer_2016_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Waterproof Rain Suit in blue",
+      "credit": "Alexander Dummer 4dgraphic",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Alexander_Dummer_2016_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-08-15"
+  },
+  {
+    "id": 50,
+    "sku": "KS-COT-050",
+    "name": "Leopard Print Jacket",
+    "slug": "leopard-print-jacket-leopard",
+    "description": "A fun printed jacket with a warm collar.",
+    "category": [
+      "Children"
+    ],
+    "collection": [
+      "Coats and Jacket"
+    ],
+    "price": 47.99,
+    "salePrice": 37.99,
+    "currency": "USD",
+    "colour": "Leopard",
+    "size": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "units": 58,
+    "variants": [
+      {
+        "sku": "KS-COT-050-23Y",
+        "colour": "Leopard",
+        "size": "2-3Y",
+        "units": 20
+      },
+      {
+        "sku": "KS-COT-050-45Y",
+        "colour": "Leopard",
+        "size": "4-5Y",
+        "units": 15
+      },
+      {
+        "sku": "KS-COT-050-67Y",
+        "colour": "Leopard",
+        "size": "6-7Y",
+        "units": 3
+      },
+      {
+        "sku": "KS-COT-050-89Y",
+        "colour": "Leopard",
+        "size": "8-9Y",
+        "units": 20
+      }
+    ],
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Happy_Child_%28Unsplash%29.jpg/960px-Happy_Child_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Leopard Print Jacket in leopard",
+      "credit": "Annie Spratt anniespratt",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Happy_Child_(Unsplash).jpg"
+    },
+    "dateAdded": "2026-10-27"
+  }
+]
