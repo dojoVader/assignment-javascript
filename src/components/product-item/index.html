@@ -1,0 +1,109 @@
+<style>
+  :host {
+    display: block;
+    color: var(--color-ink, #1c1c1a);
+    font-size: 13px;
+  }
+
+  :host([hidden]) {
+    display: none;
+  }
+
+  .media {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #f6f6f6;
+  }
+
+  ::slotted([slot="image"]) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+  }
+
+  .like {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 0.85);
+    color: inherit;
+    font: inherit;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  ::slotted([slot="badge"]) {
+    padding: 3px 10px !important; /* the page reset would win otherwise */
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.85);
+  }
+
+  /* Show one emoji or the other */
+  :host(:not([liked])) .liked-emoji,
+  :host([liked]) .like-emoji {
+    display: none;
+  }
+
+  .details {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .price {
+    font-family: var(--font-display, serif);
+  }
+
+  .colors {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 8px;
+  }
+
+  /* Each colour is an element with slot="color" and a background */
+  ::slotted([slot="color"]) {
+    width: 10px;
+    height: 10px;
+    border: 1px solid var(--color-line, #d4d4d4);
+  }
+
+  ::slotted([slot="color"][aria-current="true"]) {
+    outline: 1px solid var(--color-ink, #1c1c1a);
+    outline-offset: 1px;
+  }
+</style>
+
+<article>
+  <div class="media">
+    <slot name="image"></slot>
+    <span class="badge"><slot name="badge"></slot></span>
+    <button type="button" class="like" aria-label="Add to favourites" aria-pressed="false">
+      <span class="like-emoji"><slot name="like">♡</slot></span>
+      <span class="liked-emoji"><slot name="liked">❤️</slot></span>
+    </button>
+  </div>
+  <div class="details">
+    <slot name="title"></slot>
+    <span class="price"><slot name="price"></slot></span>
+  </div>
+  <div class="colors">
+    <slot name="color"></slot>
+    <slot name="more-colors"></slot>
+  </div>
+</article>
