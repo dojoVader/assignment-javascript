@@ -55,6 +55,7 @@ export function createProductItem(product) {
     image.src = product.image.url;
 
     const title = slotted('a', 'title', product.name);
+    title.href = `#/products/${product.id}`;
     title.dataset.links = `#/products/${product.id}`;
 
     const price = slotted('span', 'price', formatPrice(product.salePrice ?? product.price, product.currency));

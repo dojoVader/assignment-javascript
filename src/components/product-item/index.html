@@ -16,6 +16,11 @@
     background: #f6f6f6;
   }
 
+  .image-link {
+    display: block;
+    height: 100%;
+  }
+
   ::slotted([slot="image"]) {
     display: block;
     width: 100%;
@@ -24,6 +29,7 @@
   }
 
   .badge {
+    pointer-events: none;
     position: absolute;
     top: 10px;
     left: 10px;
@@ -102,7 +108,8 @@
 
 <article>
   <div class="media">
-    <slot name="image"></slot>
+    <!-- The title links to the same page, so keyboards and screen readers can skip this one -->
+    <a class="image-link" tabindex="-1" aria-hidden="true"><slot name="image"></slot></a>
     <span class="badge"><slot name="badge"></slot></span>
     <div class="actions">
       <button type="button" class="add-to-cart" aria-label="Add to cart">

@@ -28,6 +28,7 @@ export class ProductItem extends HTMLElement {
     set product(product) {
         this.#product = product;
         if (this.infoButton) this.infoButton.hidden = !product;
+        if (product) this.shadowRoot.querySelector('.image-link')?.setAttribute('href', `#/products/${product.id}`);
     }
 
     addToCart() {
