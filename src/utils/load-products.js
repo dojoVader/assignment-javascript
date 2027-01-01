@@ -10,7 +10,7 @@ export function loadProducts() {
 }
 
 async function fetchProducts() {
-    // Resolved from this file, because fetch paths are otherwise relative to the page
+
     const response = await fetch(new URL('../data/inventory.json', import.meta.url));
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
