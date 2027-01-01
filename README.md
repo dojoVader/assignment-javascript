@@ -49,12 +49,15 @@ Each folder in `components/` and `views/` has an `index.html` (the template) and
 - **`src/main.js`**: This is the entry point of the application, where the routes are defined and the router is initialized.
 
 
-Rational for custom classes:
+### Rational for custom classes:
 
-TemplateManager: A simple static class that manages templates for the component, it keeps the template in memory and allows us to clone it when needed.
+**TemplateManager:** A simple static class that manages templates for the component, it keeps the template in memory and allows us to clone it when needed.
 
-CacheStorage: A simple static class that manages the cart items in local storage, it allows us to add, remove and get items from the cart.
+**CacheStorage:** A simple static class that manages the cart items in local storage, it allows us to add, remove and get items from the cart.
 
-What could be better:
+**Native Dispatch Event:** I initially had my mind on a Publish/Subscribe pattern, but I realized that the native dispatch event is a better approach because it's built-in and allows us to communicate between components without having to worry about dependencies or conflicts with other code.
+
+### What could be better:
 
 loadData refetches the data every time a route is changed, this could be improved by caching the data in memory and only fetching it once. This would improve the performance of the application.
+
