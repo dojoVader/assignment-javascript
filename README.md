@@ -52,6 +52,7 @@ Each folder in `components/` and `views/` has an `index.html` (the template) and
 Rational for custom classes:
 
 TemplateManager: A simple static class that manages templates for the component, it keeps the template in memory and allows us to clone it when needed.
+
 CacheStorage: A simple static class that manages the cart items in local storage, it allows us to add, remove and get items from the cart.
 
 What could be better:
